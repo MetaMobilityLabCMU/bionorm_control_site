@@ -1,0 +1,36 @@
+# ---- Footage: never commit by accident -----------------------------------
+# Video is blocked everywhere in this repository. A blurred, reviewed clip is
+# added on purpose with:  git add -f static/videos/<name>.mp4
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.mts
+*.wmv
+*.webm
+static/videos/*
+!static/videos/README.md
+raw/
+footage/
+
+# ---- Large source files that do not belong on the site --------------------
+*.step
+*.stp
+*.sldprt
+*.sldasm
+*Consolidated*.glb
+
+# ---- Local and editor files ------------------------------------------------
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.tmp
+
+# ---- Not wanted in the repository ------------------------------------------------
+# (Ignoring only stops new adds. A file git already tracks must also be removed with `git rm`.)
+static/images/cmu-wordmark-*.png

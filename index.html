@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- DRAFT: remove the next line when the site goes public -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Normative, Biomechanics-Informed Labels Reduce Annotation Burden of Task-Generalizable Hip Exoskeleton Control</title>
+  <meta name="description" content="A hip exoskeleton controller trained on bio-normative labels synthesized from open-source joint moment data, evaluated against a biological torque controller in ten participants.">
+  <link rel="stylesheet" href="static/css/site.css?v=10">
+  <script>
+    // Load the Draco mesh decoder from this site instead of a third-party CDN.
+    self.ModelViewerElement = self.ModelViewerElement || {};
+    self.ModelViewerElement.dracoDecoderLocation = new URL('static/vendor/draco/', document.baseURI).href;
+  </script>
+  <script type="module" src="static/vendor/model-viewer.min.js"></script>
+  <script defer src="static/js/site.js?v=2"></script>
+  <script defer src="static/js/label-math.js?v=1"></script>
+  <script defer src="static/js/charts.js?v=5"></script>
+  <script defer src="static/js/intro.js?v=1"></script>
+</head>
+<body>
+
+<!-- DRAFT: remove this banner when the site goes public -->
+<div class="draft-banner" role="note">Draft for internal review. Not for distribution. Dashed boxes mark content still to be added.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Normative, Biomechanics-Informed Labels Reduce Annotation Burden of Task-Generalizable Hip Exoskeleton Control</h1>
+    <p class="authors">
+      <span>Nate Shoemaker-Trejo<sup>1</sup></span>, <span>Oscar Luo<sup>1</sup></span>, <span>Rajiv Joshi<sup>1</sup></span>, <span>Jimin An<sup>1</sup></span>,
+      <span>Changseob Song<sup>1</sup></span>, <span>Maria Tagliaferri<sup>1</sup></span>, <span>Dongho Park<sup>2</sup></span>, <span>Aaron Young<sup>2</sup></span>, <span>Inseung Kang<sup>1</sup></span>
+    </p>
+    <p class="affiliations"><span><sup>1</sup>Carnegie Mellon University</span> <span><sup>2</sup>Georgia Institute of Technology</span></p>
+    <nav class="buttons" aria-label="Paper links">
+      <a class="lab-mark" href="https://metamobility.cmu.edu/" target="_blank" rel="noopener" title="MetaMobility Lab">
+        <img src="static/images/metamobility_logo.png" alt="MetaMobility Lab" width="64" height="64">
+      </a>
+      <!-- ARXIV PLACEHOLDER: when the preprint is posted, replace this span with
+           <a class="btn" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" rel="noopener">Paper (arXiv)</a> -->
+      <span class="btn is-disabled" aria-disabled="true">Paper on arXiv (link pending)</span>
+      <span class="btn is-disabled" aria-disabled="true">Code (soon)</span>
+      <a class="btn" href="#cite">Cite</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section id="intro" class="band">
+  <div class="wrap">
+    <div class="pending" data-widget="intro" data-curves="static/data/intro_curves.json?v=1" data-labels="static/data/label_lookup_state.json?v=2">
+      <strong>Intro animation</strong>
+      <span>Could not load. If you opened this page by double-clicking it, use <code>preview.bat</code> instead.</span>
+    </div>
+  </div>
+  <div class="wrap narrow">
+    <p class="lede">Exoskeleton controllers that adapt to the task usually learn from joint moment labels, and those labels have to be measured in a motion capture lab for each new device.</p>
+    <p class="lede">We built substitute labels from trends in open-source joint moment data, trained a hip exoskeleton controller on them, and tested it against a biological torque controller in ten people.</p>
+  </div>
+</section>
+
+<section id="labels">
+  <div class="wrap wide">
+    <h2>Bio-normative labels</h2>
+    <p class="lede">We took six features of hip moment from an open dataset, fitted each one as a plane over walking speed and incline, and rebuilt an assistance profile from them. Move the sliders: the dots slide across the planes and the label follows.</p>
+    <div class="label-flow">
+      <figure class="origin">
+        <img src="static/images/label_origin.svg?v=1" width="360" height="700" alt="Step 1: stride-averaged hip moment from an open dataset at five level-ground speeds, with the extension peak, flexion peak and two zero crossings marked on each curve. Step 2: extension peak magnitude for every source condition against walking speed, with the fitted plane drawn at 0 and 18 degrees of incline.">
+      </figure>
+      <div class="pending" data-widget="label-explorer" data-src="static/data/label_lookup_state.json?v=2">
+        <strong>Interactive label explorer</strong>
+        <span>Could not load its data file. If you opened this page by double-clicking it, use <code>preview.bat</code> instead.</span>
+      </div>
+    </div>
+    <p class="side-note">Source data: J. Camargo, A. Ramanathan, W. Flanagan and A. Young, &ldquo;A comprehensive, open-source dataset of lower limb biomechanics in multiple conditions of stairs, ramps, and level-ground ambulation and transitions,&rdquo; <em>Journal of Biomechanics</em>, vol.&nbsp;119, 2021. <a href="https://doi.org/10.1016/j.jbiomech.2021.110320" target="_blank" rel="noopener">doi:10.1016/j.jbiomech.2021.110320</a></p>
+  </div>
+</section>
+
+<section id="hardware" class="band">
+  <div class="wrap narrow">
+    <h2>Hip exoskeleton</h2>
+    <p class="lede">The controller runs on a bilateral hip exoskeleton that assists hip flexion and extension, with one actuator at each hip and a computer mounted on the pelvis. Drag the model to look around it.</p>
+    <div class="viewer-wrap">
+      <model-viewer id="cad-viewer" src="static/models/exo_v2.glb?v=1"
+                    alt="Interactive 3D model of the bilateral hip exoskeleton"
+                    poster="static/images/cad_poster.jpg"
+                    loading="lazy" reveal="auto"
+                    camera-controls auto-rotate rotation-per-second="20deg"
+                    shadow-intensity="0.8" environment-image="neutral" exposure="1.1"
+                    interaction-prompt="none" touch-action="pan-y"></model-viewer>
+      <div class="viewer-controls">
+        <button type="button" class="js-rotate-toggle" aria-pressed="true">Pause rotation</button>
+        <button type="button" class="js-reset-view">Reset view</button>
+      </div>
+    </div>
+    <p class="side-note">Total mass 4.0&nbsp;kg. Drag to rotate, scroll or pinch to zoom.</p>
+  </div>
+</section>
+
+<section id="experiment">
+  <div class="wrap">
+    <h2>Experimental protocol</h2>
+    <p class="lede">Ten adults walked on a treadmill in three tests, each with no assistance, with a baseline biological torque controller and with the bio-normative controller, while we measured their metabolic rate. The video shows one representative trial, and the cards below it list every test condition.</p>
+    <div class="clip-grid">
+      <!-- One <figure class="clip"> per video. To add a video: copy a block, change the
+           file name (three places) and the caption. Files go in static/videos/ and are
+           added to git by hand; see static/videos/README.md. -->
+      <figure class="clip">
+        <div class="video-slot" data-label="Level ground, 1.2 m/s" data-file="static/videos/level_ground_1p2mps.mp4">
+          <video controls muted loop playsinline preload="metadata" src="static/videos/level_ground_1p2mps.mp4"></video>
+        </div>
+        <figcaption>Representative level-ground trial at 1.2&nbsp;m/s with the bio-normative controller. The plots show the torque it commands, live. Recorded separately from the ten study participants.</figcaption>
+      </figure>
+    </div>
+
+    <div class="conditions" role="group" aria-label="Test conditions">
+      <p class="conditions-head">Three walking tests, 5 minutes each, repeated under three assistance conditions in random order:</p>
+      <ul class="cond-chips">
+        <li><span class="dot dot-none"></span>No assistance</li>
+        <li><span class="dot dot-base"></span>Baseline biological torque controller</li>
+        <li><span class="dot dot-bio"></span>Bio-normative controller</li>
+      </ul>
+      <div class="cond-grid">
+        <div class="cond">
+          <svg viewBox="0 0 200 96" aria-hidden="true"><g transform="rotate(0 100 62)" fill="none" stroke="#16191d" stroke-width="2.5" stroke-linecap="round"><rect x="34" y="54" width="132" height="16" rx="8"/><circle cx="42" cy="62" r="3" fill="#16191d"/><circle cx="158" cy="62" r="3" fill="#16191d"/><path d="M78 40h40m-9 -7l9 7l-9 7" stroke="#0f7f83"/></g></svg>
+          <strong>Level ground</strong>
+          <span>Constant 1.2&nbsp;m/s</span>
+        </div>
+        <div class="cond">
+          <svg viewBox="0 0 200 96" aria-hidden="true"><g transform="rotate(-10 100 62)" fill="none" stroke="#16191d" stroke-width="2.5" stroke-linecap="round"><rect x="34" y="54" width="132" height="16" rx="8"/><circle cx="42" cy="62" r="3" fill="#16191d"/><circle cx="158" cy="62" r="3" fill="#16191d"/><path d="M78 40h40m-9 -7l9 7l-9 7" stroke="#0f7f83"/></g><path d="M34 84h132" stroke="#9aa3aa" stroke-width="1.5" stroke-dasharray="4 4"/><text x="176" y="80" font-size="13" fill="#4a5158">10&deg;</text></svg>
+          <strong>Incline</strong>
+          <span>10&deg; at a constant 0.8&nbsp;m/s</span>
+        </div>
+        <div class="cond">
+          <svg viewBox="0 0 200 96" aria-hidden="true"><path d="M44 22H184M44 74H184" stroke="#e3e7ea" stroke-width="1.5"/><text x="38" y="26" font-size="12" fill="#4a5158" text-anchor="end">1.2</text><text x="38" y="78" font-size="12" fill="#4a5158" text-anchor="end">0.6</text><text x="114" y="92" font-size="12" fill="#6f777f" text-anchor="middle">time</text><polyline points="44,74 64,22 84,74 104,22 124,74 144,22 164,74 184,22" fill="none" stroke="#0f7f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          <strong>Varying speed</strong>
+          <span>Level ground, speed rising and falling between 0.6 and 1.2&nbsp;m/s</span>
+        </div>
+      </div>
+      <p class="conditions-head">One tracking test, bio-normative controller only:</p>
+      <div class="cond cond-wide">
+        <svg viewBox="0 0 300 96" aria-hidden="true"><path d="M30 80H280" stroke="#e3e7ea" stroke-width="1.5"/><polyline points="30,16 80,16 80,32 130,32 130,48 180,48 180,64 230,64 230,80 280,80" fill="none" stroke="#0f7f83" stroke-width="2.5" stroke-linejoin="round"/><g font-size="12" fill="#4a5158" text-anchor="middle"><text x="55" y="11">8&deg;</text><text x="105" y="27">6&deg;</text><text x="155" y="43">4&deg;</text><text x="205" y="59">2&deg;</text><text x="255" y="75">0&deg;</text></g></svg>
+        <div>
+          <strong>Incline sweep</strong>
+          <span>0.8&nbsp;m/s, stepping down from 8&deg; to 0&deg; in 2&deg; steps of 30 seconds. The inclines of 2&deg;, 4&deg; and 6&deg; were absent from the controller's training data.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results" class="band">
+  <div class="wrap">
+    <h2>Results</h2>
+    <div class="pending" data-widget="results-viewer" data-src="static/data/tracking_group.json">
+      <strong>Results viewer</strong>
+      <span>Could not load its data file. If you opened this page by double-clicking it, serve the folder instead (see README).</span>
+    </div>
+    <p class="todo-inline">Draft data: tracking curves are from the Nov&nbsp;13 viewer export and should be re-exported before launch.</p>
+
+    <ul class="takeaways">
+      <li>A controller trained only on bio-normative labels reduced net metabolic rate by 6.9&ndash;9.8% relative to no assistance.</li>
+      <li>Its metabolic benefit did not differ significantly from that of a biological torque controller at matched torque amplitude.</li>
+      <li>Exoskeleton controllers do not necessarily need device-specific joint moment measurements to provide metabolic benefit across walking tasks.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="cite">
+  <div class="wrap narrow">
+    <h2>Cite</h2>
+    <p class="todo-inline">Placeholder entry. Update the venue, year and identifiers when the paper is posted.</p>
+    <div class="bibtex">
+      <button type="button" class="js-copy-bibtex">Copy</button>
+<pre id="bibtex-text">@article{shoemakertrejo2026bionormative,
+  title   = {Normative, Biomechanics-Informed Labels Reduce Annotation Burden of Task-Generalizable Hip Exoskeleton Control},
+  author  = {Shoemaker-Trejo, Nate and Luo, Oscar and Joshi, Rajiv and An, Jimin and Song, Changseob and Tagliaferri, Maria and Park, Dongho and Young, Aaron and Kang, Inseung},
+  year    = {2026},
+  note    = {Manuscript in preparation}
+}</pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>MetaMobility Lab, Carnegie Mellon University.</p>
+    <p class="small">3D viewer: <a href="https://modelviewer.dev/" target="_blank" rel="noopener">&lt;model-viewer&gt;</a> (Apache-2.0). See <code>THIRD_PARTY.md</code> in the site repository.</p>
+  </div>
+</footer>
+
+</body>
+</html>

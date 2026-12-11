@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 700" role="img" aria-label="Where the feature planes come from: hip moment curves from an open dataset with four features marked, and one feature plotted for every source condition with its fitted plane." xmlns:c2pa="http://c2pa.org/manifest">
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;fill:#4a5158}.h{font-size:15px;font-weight:700;fill:#16191d}.t{font-size:12.5px}.s{font-size:12px;fill:#6f777f}.k{font-size:12.5px;fill:#16191d}</style>
+<text x="8.0" y="20.0" class="h" text-anchor="start" >1. Hip moment in an open dataset</text>
+<text x="8.0" y="38.0" class="s" text-anchor="start" >Level ground, lighter to darker: 0.6, 0.9, 1.2, 1.5, 1.8 m/s</text>
+<line x1="50" x2="346" y1="219.4" y2="219.4" stroke="#e3e7ea"/>
+<text x="44.0" y="223.4" class="s" text-anchor="end" >−0.5</text>
+<line x1="50" x2="346" y1="174.5" y2="174.5" stroke="#9aa3aa"/>
+<text x="44.0" y="178.5" class="s" text-anchor="end" >0.0</text>
+<line x1="50" x2="346" y1="129.6" y2="129.6" stroke="#e3e7ea"/>
+<text x="44.0" y="133.6" class="s" text-anchor="end" >0.5</text>
+<line x1="50" x2="346" y1="84.7" y2="84.7" stroke="#e3e7ea"/>
+<text x="44.0" y="88.7" class="s" text-anchor="end" >1.0</text>
+<text x="50.0" y="278.0" class="s" text-anchor="middle" >0</text>
+<text x="109.2" y="278.0" class="s" text-anchor="middle" >20</text>
+<text x="168.4" y="278.0" class="s" text-anchor="middle" >40</text>
+<text x="227.6" y="278.0" class="s" text-anchor="middle" >60</text>
+<text x="286.8" y="278.0" class="s" text-anchor="middle" >80</text>
+<text x="346.0" y="278.0" class="s" text-anchor="middle" >100</text>
+<text x="198.0" y="294.0" class="t" text-anchor="middle" >Gait cycle (%)</text>
+<text x="13.0" y="162.0" class="t" text-anchor="middle" transform="rotate(-90 13 162.0)">Hip moment (N·m/kg)</text>
+<polyline points="53.0,159.6 58.9,160.6 64.8,160.2 70.7,157.1 76.6,153.6 82.6,151.1 88.5,149.8 94.4,149.5 100.3,150.1 106.2,151.6 112.2,153.6 118.1,156.3 124.0,159.1 129.9,161.7 135.8,163.5 141.8,164.9 147.7,166.3 153.6,168.1 159.5,170.1 165.4,172.4 171.4,174.8 177.3,177.2 183.2,180.0 189.1,183.2 195.0,186.1 201.0,188.9 206.9,191.1 212.8,191.7 218.7,191.0 224.6,189.9 230.6,189.7 236.5,191.1 242.4,192.5 248.3,192.5 254.2,191.5 260.2,190.0 266.1,188.6 272.0,187.3 277.9,186.2 283.8,185.5 289.8,185.1 295.7,184.4 301.6,182.5 307.5,178.3 313.4,171.5 319.4,163.6 325.3,158.6 331.2,160.0 337.1,165.3 343.0,165.8" fill="none" stroke="#c3c9ce" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="53.0,142.5 58.9,144.4 64.8,147.7 70.7,147.4 76.6,143.9 82.6,140.9 88.5,140.7 94.4,143.0 100.3,146.7 106.2,150.6 112.2,154.4 118.1,157.9 124.0,160.9 129.9,163.4 135.8,165.8 141.8,167.9 147.7,170.1 153.6,172.6 159.5,175.4 165.4,178.4 171.4,182.1 177.3,186.4 183.2,191.4 189.1,196.6 195.0,201.4 201.0,204.2 206.9,204.1 212.8,201.7 218.7,199.3 224.6,198.8 230.6,199.7 236.5,199.8 242.4,198.0 248.3,195.4 254.2,192.4 260.2,189.6 266.1,187.3 272.0,185.9 277.9,185.4 283.8,185.5 289.8,185.6 295.7,184.4 301.6,180.3 307.5,172.4 313.4,162.0 319.4,152.1 325.3,146.6 331.2,147.6 337.1,150.9 343.0,149.9" fill="none" stroke="#a3abb2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="53.0,122.8 58.9,125.8 64.8,133.4 70.7,138.0 76.6,137.6 82.6,135.8 88.5,136.5 94.4,140.3 100.3,145.8 106.2,151.7 112.2,156.7 118.1,160.7 124.0,163.9 129.9,166.7 135.8,169.2 141.8,171.6 147.7,174.3 153.6,177.7 159.5,181.5 165.4,186.4 171.4,192.6 177.3,200.3 183.2,208.5 189.1,215.8 195.0,219.8 201.0,219.5 206.9,215.9 212.8,212.4 218.7,212.1 224.6,213.2 230.6,212.6 236.5,208.9 242.4,203.8 248.3,198.5 254.2,193.6 260.2,189.8 266.1,187.2 272.0,186.0 277.9,186.0 283.8,186.1 289.8,184.9 295.7,180.6 301.6,172.4 307.5,160.4 313.4,147.6 319.4,137.3 325.3,132.4 331.2,132.7 337.1,133.6 343.0,130.6" fill="none" stroke="#7f8890" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="53.0,99.9 58.9,103.3 64.8,113.3 70.7,121.0 76.6,123.9 82.6,124.2 88.5,126.2 94.4,131.7 100.3,139.5 106.2,147.8 112.2,155.2 118.1,161.3 124.0,165.7 129.9,169.4 135.8,172.2 141.8,174.8 147.7,177.9 153.6,181.9 159.5,187.8 165.4,195.0 171.4,204.2 177.3,215.4 183.2,226.2 189.1,234.7 195.0,238.7 201.0,237.7 206.9,233.2 212.8,230.4 218.7,229.7 224.6,229.0 230.6,224.9 236.5,218.3 242.4,210.6 248.3,203.3 254.2,196.5 260.2,191.6 266.1,188.4 272.0,187.5 277.9,187.6 283.8,187.5 289.8,185.0 295.7,178.6 301.6,167.3 307.5,152.6 313.4,137.8 319.4,126.0 325.3,119.5 331.2,117.5 337.1,115.2 343.0,109.2" fill="none" stroke="#5b646c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="53.0,72.8 58.9,75.2 64.8,87.6 70.7,99.0 76.6,108.0 82.6,112.2 88.5,118.2 94.4,125.9 100.3,135.9 106.2,145.9 112.2,154.7 118.1,161.8 124.0,167.0 129.9,170.7 135.8,173.7 141.8,176.7 147.7,180.9 153.6,186.6 159.5,194.7 165.4,204.6 171.4,216.8 177.3,229.6 183.2,241.6 189.1,250.3 195.0,254.7 201.0,254.8 206.9,252.6 212.8,251.0 218.7,248.3 224.6,243.0 230.6,234.7 236.5,224.4 242.4,215.0 248.3,206.1 254.2,199.1 260.2,193.8 266.1,190.2 272.0,188.1 277.9,186.4 283.8,183.6 289.8,177.5 295.7,167.5 301.6,153.7 307.5,137.7 313.4,122.8 319.4,110.7 325.3,103.0 331.2,98.2 337.1,92.8 343.0,84.1" fill="none" stroke="#2f363c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="94.4" cy="149.5" r="4.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<rect x="243.8" y="188.0" width="9.0" height="9.0" fill="#8f55d6" stroke="#fff" stroke-width="1.5"/>
+<path d="M170.7 168.9L176.3 174.5L170.7 180.1L165.1 174.5Z" fill="#e07b00" stroke="#fff" stroke-width="1.5"/>
+<path d="M310.8 168.9L316.5 179.3L305.2 179.3Z" fill="#c93f6e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="88.5" cy="140.7" r="4.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<rect x="196.5" y="199.7" width="9.0" height="9.0" fill="#8f55d6" stroke="#fff" stroke-width="1.5"/>
+<path d="M157.6 168.9L163.3 174.5L157.6 180.1L152.0 174.5Z" fill="#e07b00" stroke="#fff" stroke-width="1.5"/>
+<path d="M305.9 168.9L311.6 179.3L300.3 179.3Z" fill="#c93f6e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="53.0" cy="122.8" r="4.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<rect x="190.5" y="215.3" width="9.0" height="9.0" fill="#8f55d6" stroke="#fff" stroke-width="1.5"/>
+<path d="M148.0 168.9L153.6 174.5L148.0 180.1L142.4 174.5Z" fill="#e07b00" stroke="#fff" stroke-width="1.5"/>
+<path d="M300.1 168.9L305.7 179.3L294.5 179.3Z" fill="#c93f6e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="53.0" cy="99.9" r="4.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<rect x="190.5" y="234.2" width="9.0" height="9.0" fill="#8f55d6" stroke="#fff" stroke-width="1.5"/>
+<path d="M141.0 168.9L146.7 174.5L141.0 180.1L135.4 174.5Z" fill="#e07b00" stroke="#fff" stroke-width="1.5"/>
+<path d="M297.8 168.9L303.4 179.3L292.2 179.3Z" fill="#c93f6e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="53.0" cy="72.8" r="4.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<rect x="196.5" y="250.3" width="9.0" height="9.0" fill="#8f55d6" stroke="#fff" stroke-width="1.5"/>
+<path d="M137.5 168.9L143.1 174.5L137.5 180.1L131.8 174.5Z" fill="#e07b00" stroke="#fff" stroke-width="1.5"/>
+<path d="M291.5 168.9L297.1 179.3L285.9 179.3Z" fill="#c93f6e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="14.0" cy="314.0" r="5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<text x="26.0" y="318.0" class="k" text-anchor="start" >Extension peak</text>
+<path d="M190.0 307.8L196.2 314.0L190.0 320.2L183.8 314.0Z" fill="#e07b00" stroke="#fff" stroke-width="1.5"/>
+<text x="202.0" y="318.0" class="k" text-anchor="start" >First zero crossing</text>
+<rect x="9.0" y="331.0" width="10" height="10" fill="#8f55d6" stroke="#fff" stroke-width="1.5"/>
+<text x="26.0" y="340.0" class="k" text-anchor="start" >Flexion peak</text>
+<path d="M190.0 329.8L196.2 341.3L183.8 341.3Z" fill="#c93f6e" stroke="#fff" stroke-width="1.5"/>
+<text x="202.0" y="340.0" class="k" text-anchor="start" >Second zero crossing</text>
+<text x="8.0" y="380.0" class="h" text-anchor="start" >2. One feature, every condition</text>
+<text x="8.0" y="398.0" class="s" text-anchor="start" >Extension peak magnitude in each source condition</text>
+<line x1="50" x2="346" y1="586.0" y2="586.0" stroke="#9aa3aa"/>
+<text x="44.0" y="590.0" class="s" text-anchor="end" >0.0</text>
+<line x1="50" x2="346" y1="544.9" y2="544.9" stroke="#e3e7ea"/>
+<text x="44.0" y="548.9" class="s" text-anchor="end" >0.5</text>
+<line x1="50" x2="346" y1="503.7" y2="503.7" stroke="#e3e7ea"/>
+<text x="44.0" y="507.7" class="s" text-anchor="end" >1.0</text>
+<line x1="50" x2="346" y1="462.6" y2="462.6" stroke="#e3e7ea"/>
+<text x="44.0" y="466.6" class="s" text-anchor="end" >1.5</text>
+<line x1="50" x2="346" y1="421.4" y2="421.4" stroke="#e3e7ea"/>
+<text x="44.0" y="425.4" class="s" text-anchor="end" >2.0</text>
+<text x="65.2" y="602.0" class="s" text-anchor="middle" >0.5</text>
+<text x="141.1" y="602.0" class="s" text-anchor="middle" >1.0</text>
+<text x="217.0" y="602.0" class="s" text-anchor="middle" >1.5</text>
+<text x="292.9" y="602.0" class="s" text-anchor="middle" >2.0</text>
+<text x="198.0" y="618.0" class="t" text-anchor="middle" >Walking speed (m/s)</text>
+<text x="13.0" y="501.0" class="t" text-anchor="middle" transform="rotate(-90 13 501.0)">N·m/kg</text>
+<clipPath id="c2"><rect x="50" y="412" width="296" height="174"/></clipPath>
+<line clip-path="url(#c2)" x1="65.2" y1="564.8" x2="330.8" y2="476.6" stroke="#0aa5a1" stroke-width="2" />
+<text x="241.2" y="524.4" class="s" text-anchor="start" >plane at 0°</text>
+<line clip-path="url(#c2)" x1="65.2" y1="517.3" x2="330.8" y2="429.1" stroke="#0aa5a1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="71.2" y="507.3" class="s" text-anchor="start" >plane at 18°</text>
+<circle cx="65.2" cy="565.4" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="72.8" cy="562.8" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="80.4" cy="563.1" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="87.9" cy="560.7" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="95.5" cy="561.0" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="103.1" cy="559.3" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="110.7" cy="559.3" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="118.3" cy="556.4" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="125.9" cy="555.0" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="133.5" cy="553.4" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="141.1" cy="551.2" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="148.7" cy="547.0" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="156.3" cy="543.9" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="163.8" cy="541.5" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="171.4" cy="538.6" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="179.0" cy="534.1" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="186.6" cy="531.6" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="194.2" cy="528.6" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="201.8" cy="525.4" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="209.4" cy="520.4" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="217.0" cy="517.7" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="224.6" cy="513.6" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="232.2" cy="509.1" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="239.7" cy="506.4" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="247.3" cy="500.8" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="254.9" cy="497.5" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="262.5" cy="492.8" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="270.1" cy="487.0" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="277.7" cy="448.9" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="285.3" cy="442.0" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="292.9" cy="437.9" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="300.5" cy="429.0" r="3.5" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<circle cx="125.9" cy="525.2" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="148.7" cy="513.6" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="308.1" cy="547.6" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="330.8" cy="551.0" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="148.7" cy="502.8" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="148.7" cy="492.5" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="308.1" cy="462.7" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="148.7" cy="483.0" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="285.3" cy="464.2" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="125.9" cy="483.8" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="148.7" cy="456.5" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="308.1" cy="429.5" r="3.5" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<circle cx="14.0" cy="636.0" r="4" fill="#0aa5a1" stroke="#fff" stroke-width="1.5"/>
+<text x="26.0" y="640.0" class="k" text-anchor="start" >Level ground</text>
+<circle cx="130.0" cy="636.0" r="4" fill="#fff" stroke="#0aa5a1" stroke-width="1.5"/>
+<text x="142.0" y="640.0" class="k" text-anchor="start" >Inclines, 5° to 18°</text>
+<text x="8.0" y="664.0" class="s" text-anchor="start" >A plane over speed and incline is fitted to each</text>
+<text x="8.0" y="680.0" class="s" text-anchor="start" >of the six features (peak sizes and all four timings).</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozMDY4ODcyNC1kZDM1LTRiZWUtYjMzMC02ZjM2ZDQ3NjA1YTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO74acJmWOCPOkIS+Agf0hMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMDdiNGY4Mi1lMmNkLTQ5YmQtYjg3Ni0xYTgzMjcwMWMxNmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWjDzGtx+L7BoTielwY+7lAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggJdJY61bfbb4CnEgMh3rjMi+XUPixBNx8WYl6yW4CYOakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEFS6mf87UU4w5idLAS1CnIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHCXgS4ZsgFiQFhEKP6bK2y3Q8Zi/9yMP2qMM7Oo6rKAZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTfxZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjMwNjg4NzI0LWRkMzUtNGJlZS1iMzMwLTZmMzZkNDc2MDVhMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI5ZWY1MzQyLWRlY2EtNGVmMS1iODFlLWQxMzE3NDQxNGQ1ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAl0ljrVt9tvgKcSAyHeuMyL5dQ+LEE3HxZiXrJbgJg5qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggRNykZQafxRVErNFEX+X5vayU5PClyYSvGX+xb/TIDn2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggaM1EIzfXGQH8EJvaQV/L413riDAiBC0hH9DMPA5+FUR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJln32/olQwVuLbKq+U7PD6FJ83BiTSIQtt2m5E/g80y1aYF+2qdZ3zMZocWZUjHQvNkrJ1eoCLvzGdhemUTcQA=</c2pa:manifest></metadata></svg>
