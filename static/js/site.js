@@ -67,7 +67,11 @@
 
     function paint() {
       if (!toggle) return;
-      toggle.textContent = viewer.autoRotate ? 'Pause rotation' : 'Resume rotation';
+      var on = viewer.autoRotate, name = on ? 'Pause rotation' : 'Resume rotation';
+      toggle.innerHTML = on
+        ? '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>'
+        : '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>';
+      toggle.setAttribute('aria-label', name); toggle.title = name;
       toggle.setAttribute('aria-pressed', viewer.autoRotate ? 'true' : 'false');
     }
     if (toggle) toggle.addEventListener('click', function () { viewer.autoRotate = !viewer.autoRotate; paint(); });

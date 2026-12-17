@@ -10,7 +10,7 @@ To add one: copy it here under the name the page expects, then
 
 | File | Where it appears | Source file |
 |---|---|---|
-| `level_ground_1p2mps.mp4` | Experimental protocol section, first clip | The level-ground `tcn_trt` trial clip supplied 2026-12-11 (`tcn_trt` = bio-normative controller). Representative trial recorded after the study, not one of the ten study participants. Checked 2026-12-11: face blurred in all 1302 frames, no audio; the participant code is printed in the clip's subtitle. |
+| `ExperimentalProtocol.mp4` | Experimental protocol section | Rendered from `walking_conditions.kdenlive` (in this folder, not tracked): the three `tcn_trt` trial clips together, then each in turn (`tcn_trt` = bio-normative controller). Representative trials recorded after the study, not the ten study participants. The three source clips were checked for face blur on 2026-12-17; the rendered file itself has not been checked. The participant code is printed in the clips' subtitle. |
 
 To add another clip to the page, copy a `<figure class="clip">` block in the
 Experiment section of `index.html` and change the file name and caption.

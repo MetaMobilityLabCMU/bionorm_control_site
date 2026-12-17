@@ -275,7 +275,7 @@
 
       var grid = html('div', 'explorer-grid', null, host);
       var left = html('div', 'explorer-planes', null, grid), right = html('div', 'explorer-curve', null, grid);
-      html('p', 'step-title', '3. A plane fitted to each feature', left);
+      html('p', 'step-title', 'A plane fitted to each feature', left);
       var tested = { s0: 0.6, s1: 1.2, i0: 0, i1: 10 };
       function zRange(keys, scale) {
         var a = Infinity, b = -Infinity;
@@ -295,7 +295,7 @@
         planes: [{ feat: 'max', plane: planes.max_pct, scale: 1 }, { feat: 'max2min_zero', plane: planes.max2min_zero_pct, scale: 1 },
                  { feat: 'min', plane: planes.min_pct, scale: 1 }, { feat: 'min2max_zero', plane: planes.min2max_zero_pct, scale: 1 }] });
 
-      html('p', 'step-title', '4. The label for the chosen condition', right);
+      html('p', 'step-title', 'The label for the chosen condition', right);
       var chart = GaitChart(html('div', null, null, right), { width: 460, height: 330, yMin: lo - pad, yMax: hi + pad, yDigits: 1, yTitle: 'Label (N\u00b7m/kg), extension +', ariaLabel: 'Bio-normative label over the gait cycle for the selected speed and incline, with its four features marked' });
       var state = html('p', 'explorer-state', null, right);
       var table = html('table', 'feature-table', null, right);
@@ -378,15 +378,14 @@
   function initResults(host) {
     fetch(host.getAttribute('data-src')).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (data) {
       host.classList.remove('pending'); host.textContent = ''; host.classList.add('widget');
-      var tabs = html('div', 'tabs', null, host); tabs.setAttribute('role', 'tablist');
-      var panels = {};
+      // Two panels side by side (stacked on narrow screens): metabolic rate, then torque tracking.
+      var grid = html('div', 'results-grid', null, host);
       function tab(id, label) {
-        var b = html('button', null, label, tabs); b.type = 'button'; b.setAttribute('role', 'tab');
-        var p = html('div', 'tab-panel', null, host); p.setAttribute('role', 'tabpanel'); panels[id] = { b: b, p: p };
-        b.addEventListener('click', function () { select(id); });
+        var p = html('div', 'result-panel', null, grid);
+        html('h3', 'panel-title', label, p);
         return p;
       }
-      function select(id) { Object.keys(panels).forEach(function (k) { var on = k === id; panels[k].p.hidden = !on; panels[k].b.setAttribute('aria-selected', on ? 'true' : 'false'); }); }
+      function select() {}
 
       // -- metabolic tab
       var pm = tab('met', 'Metabolic rate');
